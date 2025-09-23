@@ -1,5 +1,5 @@
 package goha
 
 func SayHallo() string {
-	return "Hello"
+	return "Hello World"
 }
